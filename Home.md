@@ -1,1 +1,1 @@
-Welcome to the my-architecture wiki!
+ここにアーキテクチャに関する知識を集約する。
